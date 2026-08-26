@@ -31,8 +31,6 @@ So we combat this with inverse probability weighting (IPW). If a participant une
 
 Double machine learning addresses confounding by removing the parts of outcome and propensity that are explained by the features themselves. First, I trained a machine learning model to predict outcome using (X): $\hat{Y}(X)\approx E[Y\mid X]$. I then calculated the outcome residual:$\tilde{Y}=Y-\hat{Y}(X)$. I did the same with the probability a participant is treated, yielding a residual of $\tilde{T}=T-\hat{T}(X)$. At this point, we look at the relationship between these two residuals to focus on variation in treatment that cannot be predicted from an individuals characteristics. 
 
-## Stage 5: Cross Fitting
-
 
 
 
